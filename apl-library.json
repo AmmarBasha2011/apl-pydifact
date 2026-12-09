@@ -1,20 +1,20 @@
 {
-  "name": "pydifact",
-  "package": "pydifact",
-  "version": "1.0.0",
-  "title": "مكتبة pydifact — مكتبة pydifact للغة APL للغة APL",
-  "description": "مكتبة pydifact للغة APL. كلمات عربية للغة APL تلف حزمة pydifact.",
-  "entry": "pydifact_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydifact"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydifact"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydifact"
+ "name": "pydifact",
+ "package": "pydifact",
+ "version": "1.0.0",
+ "title": "مكتبة pydifact للغة APL",
+ "description": "مكتبة pydifact للغة APL. كلمات عربية للغة APL تلف حزمة pydifact.",
+ "entry": "pydifact_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydifact"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydifact"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydifact"
 }
